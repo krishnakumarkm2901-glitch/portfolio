@@ -74,7 +74,10 @@ document.addEventListener("DOMContentLoaded", function () {
       return;
     }
 
-    // If all validations pass, submit the form to the server
-    enquiryForm.submit();
+    // If all validations pass, open the user’s email client with a prefilled message
+    const subject = encodeURIComponent(`Enquiry: ${values.subject}`);
+    const body = encodeURIComponent(formatEnquiryMessage(values));
+    const mailtoLink = `mailto:krishnakumarkm2901@gmail.com?subject=${subject}&body=${body}`;
+    window.location.href = mailtoLink;
   });
 });
