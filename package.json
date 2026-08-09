@@ -1,0 +1,16 @@
+{
+  "name": "krishna-kumar-portfolio",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": { "dev": "vite", "build": "vite build", "preview": "vite preview" },
+  "dependencies": {
+    "@vitejs/plugin-react": "latest",
+    "aos": "^2.3.4",
+    "vite": "latest",
+    "react": "latest",
+    "react-dom": "latest",
+    "typed.js": "^2.1.0"
+  },
+  "devDependencies": {}
+}

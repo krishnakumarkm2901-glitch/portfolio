@@ -1,0 +1,24 @@
+:root {
+  --form-bg: #ffffff;
+  --form-border: #dbe6f3;
+  --form-shadow: rgba(20, 157, 221, 0.12);
+  --input-radius: 16px;
+  --input-padding: 14px 18px;
+  --button-bg: #149ddd;
+  --button-hover: #0f82c2;
+  --button-text: #ffffff;
+  --error-bg: #fee2e2;
+  --error-text: #991b1b;
+}
+
+
+@media (max-width: 575px) {
+  .header {
+    width: 100%;
+  }
+
+  .header~main,
+  .header~#footer {
+    margin-left: 0;
+  }
+}
