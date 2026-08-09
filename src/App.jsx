@@ -9,9 +9,9 @@ const navItems = [
 ]
 
 const skills = [
-  ['HTML', 100], ['CSS', 90], ['UIUX Designing', 70], ['App Development', 65], ['Mongodb', 45],
-  ['Python problem solving and Logical Thinking', 80], ['C problem solving and Logical Thinking', 75],
-  ['Prompt Engineering', 85], ['Java-Script', 55], ['PostgreSQL', 65],
+  ['HTML & CSS', 90], ['React.js', 75], ['UI/UX Designing', 70], ['Python', 80], ['Python Flask', 70],
+  ['MongoDB', 65], ['PostgreSQL', 65], ['Prompt Engineering', 85],
+  ['AI-Assisted Full Stack Development', 75], ['Problem Solving & Logical Thinking', 80],
 ]
 
 function Header({ open, setOpen }) {
@@ -20,10 +20,15 @@ function Header({ open, setOpen }) {
     <div className="profile-img"><img src="/assets/img/krishna pic onam.jpg" alt="" className="img-fluid rounded-circle" /></div>
     <a href="#hero" className="logo d-flex align-items-center justify-content-center"><h1 className="sitename">Krishna Kumar.KM</h1></a>
     <div className="social-links text-center">
+      <a href="https://github.com/krishnakumarkm2901-glitch"><i className="bi bi-github" /></a>
       <a href="https://x.com/Krishnakm2901?t=9RI93UWxJmsVL29RFnDNiw&s=09"><i className="bi bi-twitter-x" /></a>
       <a href="https://www.instagram.com/_pianist_krishna_29_?igsh=MWFpaXI1dGwzM3lsMg=="><i className="bi bi-instagram" /></a>
       <a href="https://www.linkedin.com/in/k-m-krishna-kumar"><i className="bi bi-linkedin" /></a>
     </div>
+    <a href="/Krishna_Kumar_Resume_Placement_2026.pdf" download className="sidebar-resume-button">
+      <i className="bi bi-file-earmark-arrow-down" />
+      <span>Download Resume</span>
+    </a>
     <nav id="navmenu" className="navmenu"><ul>
       {navItems.map(([id, icon, label], index) => <li key={id}><a href={`#${id}`} className={index === 0 ? 'active' : ''} onClick={() => setOpen(false)}><i className={`bi ${icon} navicon`} /> {label}</a></li>)}
       <li className="dropdown"><a href="#"><i className="bi bi-menu-button navicon" /> <span>Dropdown</span> <i className="bi bi-chevron-down toggle-dropdown" /></a></li>
@@ -38,18 +43,18 @@ function Title({ title, children }) {
 function Hero() {
   return <section id="hero" className="hero section dark-background">
     <img src="/assets/img/krishna pic onam.jpg" alt="" data-aos="fade-in" />
-    <div className="container" data-aos="fade-up" data-aos-delay="100"><h2>Krishna Kumar.KM</h2><p>I'm <span className="typed" data-typed-items="Frontend Developer,Full Stack Developer,Python Programmer,UIUX Designer,Prompt Engineer" /></p></div>
+    <div className="container" data-aos="fade-up" data-aos-delay="100"><h2>Krishna Kumar.KM</h2><p>I'm <span className="typed" data-typed-items="Software Developer,Full Stack Developer,React.js Developer,Python Flask Developer,UI/UX Designer" /></p></div>
   </section>
 }
 
 function About() {
   return <section id="about" className="about section">
-    <Title title="About"><p>I’m Krishna Kumar KM, a passionate frontend developer and pre-final year Computer Science student at Nehru Institute of Technology, with a strong interest in web development, UI/UX design, and modern technologies. I specialize in creating responsive, user-friendly, and visually appealing web interfaces using HTML, CSS, and JavaScript, and have hands-on experience with tools like Figma, PostgreSQL, and prompt engineering. I enjoy transforming creative ideas into clean, functional designs that focus on simplicity, clarity, and purpose. Constantly learning and exploring new tools, I am currently expanding my skills in Python and full-stack development, with the goal of contributing to impactful real-world projects while growing as a developer.</p></Title>
+    <Title title="About"><p>I’m Krishna Kumar KM, a dedicated Computer Science Engineering student at Nehru Institute of Technology with a strong interest in web development, UI/UX design, and AI-assisted full-stack development. I build clean, responsive, and user-friendly applications using React.js, Python Flask, MongoDB, PostgreSQL, HTML, and CSS. Through academic projects and a four-month full-stack development internship, I have gained practical experience creating real-world software solutions. I am seeking an opportunity as a Software Developer where I can strengthen my technical skills, contribute to meaningful projects, and grow with the organization.</p></Title>
     <div className="container" data-aos="fade-up" data-aos-delay="100"><div className="row gy-4 justify-content-center">
       <div className="col-lg-4 col-md-6 col-12"><div className="about-image-wrap"><img src="/assets/img/kmk pro.jpeg" className="img-fluid about-profile-image" alt="Krishna Kumar portrait" /></div></div>
-      <div className="col-lg-8 col-md-12 col-12 content"><h2>Frontend Developer &amp; Python Programmer.</h2>
-        <p className="fst-italic py-3">A passionate frontend developer and Python programmer who loves building responsive, user-friendly web applications. I enjoy blending creative design with clean, efficient code to create smooth and engaging user experiences. My core skills include HTML, CSS, JavaScript, Python, Figma, PostgreSQL, and prompt engineering. My focus areas include frontend development and Python programming, through which I’m learning to design responsive web interfaces, develop efficient code, and solve real-world problems using technology. I also have strong problem-solving skills and a keen interest in predictive analysis, helping me create smarter and more effective solutions. Always eager to learn and grow, I focus on developing solutions that are both functional and visually appealing.</p>
-        <div className="row"><Details items={['Birthday:|29/01/2006', 'Phone:|8807436007', 'City:|Idukki,Kerala']} /><Details items={['Age:|20', 'Degree:|BE.CSE', 'Email:|krishnakumakm2901@gmail.com']} /></div>
+      <div className="col-lg-8 col-md-12 col-12 content"><h2>Full Stack Developer &amp; UI/UX Designer.</h2>
+        <p className="fst-italic py-3">I enjoy turning ideas into practical applications that combine thoughtful interfaces with reliable backend functionality. My experience includes React.js frontends, Python Flask APIs, MongoDB and PostgreSQL databases, deployment with Vercel and Render, and AI-assisted development. I also work with Figma, wireframing, prototyping, GitHub, and prompt engineering, supported by strong problem-solving, logical thinking, teamwork, and communication skills.</p>
+        <div className="row"><Details items={['Birthday:|29/01/2006', 'Phone:|+91 8807436007', 'City:|Idukki, Kerala']} /><Details items={['Degree:|BE Computer Science and Engineering', 'CGPA:|8.21', 'Email:|krishnakumarkm2901@gmail.com']} /></div>
       </div>
     </div></div>
   </section>
@@ -61,7 +66,7 @@ function Details({ items }) {
 
 function Skills() {
   return <section id="skills" className="skills section light-background">
-    <Title title="Skills"><p>Skills are the abilities and expertise that help me build projects, solve problems, and work efficiently with tools and technologies like Frontend Development and Python.</p></Title>
+    <Title title="Skills"><p>My technical foundation covers responsive frontend development, Python Flask backends, databases, UI/UX design, AI-assisted development, deployment, and collaborative development tools.</p></Title>
     <div className="container" data-aos="fade-up" data-aos-delay="100"><div className="row skills-content skills-animation">
       {[skills.slice(0, 5), skills.slice(5)].map((group, i) => <div className="col-lg-6" key={i}>{group.map(([name, value]) => <div className="progress" key={name}>
         <span className="skill"><span>{name}</span> <i className="val">{value}%</i></span><div className="progress-bar-wrap"><div className="progress-bar" role="progressbar" aria-valuenow={value} aria-valuemin="0" aria-valuemax="100" /></div>
@@ -70,16 +75,28 @@ function Skills() {
   </section>
 }
 
-const technicalSkills = ['Programming Languages: C, Python', 'Web Frameworks: HTML, CSS,JavaScript', 'UI/UX Design: Figma, Wireframing, Prototyping, User Interface Design', 'Database Management: MongoDB, PostgreSQL', 'Additional Knowledge: Prompt Engineering', 'Tools & Environments: Visual Studio Code, Jupyter Notebook, GitHub, MS Word, Pg-Admin, Figma', 'Soft Skills: Problem-Solving, Logical Thinking, Quick Learning, Team Collaboration, Communication']
+const technicalSkills = ['Programming Languages: Python', 'Web Frameworks: HTML, CSS, React.js', 'Backend Frameworks: Python Flask', 'UI/UX Design: Figma, Wireframing, Prototyping, User Interface Design', 'Database Management: MongoDB, PostgreSQL', 'AI & Generative AI: AI-Assisted Full Stack Development', 'Additional Knowledge: Prompt Engineering', 'Tools & Environments: Visual Studio Code, Jupyter Notebook, GitHub, MS Word, Pg-Admin, Figma, Render', 'Soft Skills: Problem-Solving, Logical Thinking, Quick Learning, Team Collaboration, Communication']
+
+const projects = [
+  ['NIT Campus Mart', 'Full Stack Web Application — Student marketplace with login, product upload, search, and admin approval. HTML, CSS, JavaScript, Python Flask, MongoDB, Cloudinary, GitHub, Render.'],
+  ['Placement Tracker', 'Full Stack Web Application — Student and admin dashboards with coding-platform integration. React.js, Python Flask, MongoDB, GitHub, Vercel, Render.'],
+  ['Menu Management System', 'Responsive CRUD web application for adding, viewing, editing, and deleting menu items using HTML, CSS, JavaScript, and GitHub.'],
+  ['ATM Management System', 'Console-based Python OOP application with balance checking, deposit, and withdrawal features.'],
+  ['Student Management System', 'Python OOP system with Admin and Staff login, CRUD operations, and JSON storage.'],
+  ['Order Management System', 'Menu-driven Python OOP application with CRUD operations and JSON-based order storage.'],
+]
 
 function Resume() {
   return <section id="resume" className="resume section">
-    <Title title="Resume"><p>Passionate and detail-oriented Computer Science Engineering student with a strong foundation in web development and programming. Proficient in HTML, CSS, and JavaScript, and currently exploring Python and Full Stack Development. Adept at creating responsive, user-friendly websites with clean UI/UX designs. Seeking opportunities to apply technical skills, learn new technologies, and contribute to impactful development projects.</p><p><a href="/resume.pdf" download className="btn btn-primary">Download Resume</a></p></Title>
+    <Title title="Resume"><p>Passionate and dedicated Computer Science Engineering student interested in web development, UI/UX design, and AI-assisted full-stack development. Experienced with React.js, Python Flask, MongoDB, PostgreSQL, Figma, and modern deployment tools, and seeking an opportunity as a Software Developer.</p></Title>
     <div className="container"><div className="row"><div className="col-lg-6" data-aos="fade-up" data-aos-delay="100">
-      <h3 className="resume-title">Sumary</h3><div className="resume-item pb-0"><h4>Krishna Kumar.KM</h4><ul><li>📍Idukki,Kerala</li><li>📞+91 88074 36007</li><li>📧krishnakumarkm2901@gmail.com</li><li>🔗linkedin.com/in/k-m-krishna-kumar</li></ul></div>
-      <h3 className="resume-title">Education</h3><div className="resume-item"><h4>Higher Secondary Education &amp; (12th Standard)</h4><h5>2022-2023[Percentage:80.3%]</h5><p><em>Velammal Matriculation Higher Secondary School, Theni, Tamil Nadu</em></p><p>Completed Higher Secondary Education at Velammal Matriculation Higher Secondary School, Theni, Tamil Nadu, with strong academic performance and an early interest in computer science and technology.</p></div>
-      <div className="resume-item"><h4>Bachelor of Engineering &amp; Computer Science and Engineering</h4><h5>2023 – 2027[CGPA-8.18]</h5><p><em>Nehru Institute of Technology, Coimbatore, Tamil Nadu</em></p><p>Coursework: Web Technologies, Software Engineering, Python Programming</p></div>
-    </div><div className="col-lg-6" data-aos="fade-up" data-aos-delay="200"><h3 className="resume-title">Technical Skills</h3><div className="resume-item"><ul>{technicalSkills.map((skill) => <li key={skill}>{skill}</li>)}</ul></div></div></div></div>
+      <h3 className="resume-title">Summary</h3><div className="resume-item pb-0"><h4>Krishna Kumar KM</h4><ul><li>📍Pampadumpara, Idukki, Kerala - 685553</li><li>📞+91 8807436007</li><li>📧krishnakumarkm2901@gmail.com</li><li>🔗github.com/krishnakumarkm2901-glitch</li><li>🔗linkedin.com/in/k-m-krishna-kumar</li></ul></div>
+      <h3 className="resume-title">Education</h3><div className="resume-item"><h4>BE Computer Science and Engineering</h4><h5>2023 – 2027 | CGPA: 8.21</h5><p><em>Nehru Institute of Technology</em></p></div>
+      <div className="resume-item"><h4>12th Standard — State Board of Tamil Nadu</h4><h5>2022 – 2023 | 80.3%</h5><p><em>Velammal Matriculation Higher Secondary School</em></p></div><div className="resume-item"><h4>10th Standard — State Board of Tamil Nadu</h4><h5>2020 – 2021 | Pass</h5><p><em>Velammal Matriculation Higher Secondary School</em></p></div>
+    </div><div className="col-lg-6" data-aos="fade-up" data-aos-delay="200"><h3 className="resume-title">Technical Skills</h3><div className="resume-item"><ul>{technicalSkills.map((skill) => <li key={skill}>{skill}</li>)}</ul></div><h3 className="resume-title">Internship</h3><div className="resume-item"><h4>Full Stack Development Intern</h4><h5>4 Months</h5><p><em>Code Core Global HiTech Solution, Coimbatore</em></p></div></div>
+      <div className="col-lg-6"><h3 className="resume-title">Projects</h3>{projects.map(([name, description]) => <div className="resume-item" key={name}><h4>{name}</h4><p>{description}</p></div>)}</div>
+      <div className="col-lg-6"><h3 className="resume-title">Workshops &amp; Certifications</h3><div className="resume-item"><h4>Workshops</h4><ul><li>Green Skills and Python — Nehru Institute of Technology, 2024</li><li>One-Day Hands-on Workshop on Full Stack Development — Nehru Institute of Technology, 2025</li></ul></div><div className="resume-item"><h4>Certifications</h4><ul><li>Python for Data Science, AI &amp; Development — IBM (Coursera), 2024</li><li>Machine Learning — Coursera, 2024</li><li>AI Foundations Associate — Oracle University, 2025</li></ul></div></div>
+    </div></div>
   </section>
 }
 

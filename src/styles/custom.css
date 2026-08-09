@@ -22,3 +22,38 @@
     margin-left: 0;
   }
 }
+
+.sidebar-resume-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  margin: 18px 20px 4px;
+  padding: 12px 16px;
+  border: 1px solid rgba(20, 157, 221, 0.65);
+  border-radius: 50px;
+  color: #ffffff;
+  background: linear-gradient(135deg, #149ddd, #0878ad);
+  box-shadow: 0 8px 22px rgba(20, 157, 221, 0.25);
+  font-family: var(--nav-font);
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: 0.2px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease, background 0.3s ease;
+}
+
+.sidebar-resume-button i {
+  font-size: 18px;
+}
+
+.sidebar-resume-button:hover {
+  color: #ffffff;
+  background: linear-gradient(135deg, #31b4f1, #149ddd);
+  box-shadow: 0 10px 28px rgba(20, 157, 221, 0.42);
+  transform: translateY(-2px);
+}
+
+.sidebar-resume-button:focus-visible {
+  outline: 3px solid rgba(20, 157, 221, 0.45);
+  outline-offset: 3px;
+}
