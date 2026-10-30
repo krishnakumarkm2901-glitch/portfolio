@@ -17,7 +17,7 @@ const skills = [
 function Header({ open, setOpen }) {
   return <header id="header" className={`header dark-background d-flex flex-column${open ? ' header-show' : ''}`}>
     <i onClick={() => setOpen(!open)} className={`header-toggle d-xl-none bi ${open ? 'bi-x' : 'bi-list'}`} />
-    <div className="profile-img"><img src="/assets/img/krishna pic onam.jpg" alt="" className="img-fluid rounded-circle" /></div>
+    <div className="profile-img"><img src="/assets/img/Professional pic Krishna.jpeg" alt="Krishna Kumar" className="img-fluid rounded-circle" /></div>
     <a href="#hero" className="logo d-flex align-items-center justify-content-center"><h1 className="sitename">Krishna Kumar.KM</h1></a>
     <div className="social-links text-center">
       <a href="https://github.com/krishnakumarkm2901-glitch"><i className="bi bi-github" /></a>
@@ -25,7 +25,7 @@ function Header({ open, setOpen }) {
       <a href="https://www.instagram.com/_pianist_krishna_29_?igsh=MWFpaXI1dGwzM3lsMg=="><i className="bi bi-instagram" /></a>
       <a href="https://www.linkedin.com/in/k-m-krishna-kumar"><i className="bi bi-linkedin" /></a>
     </div>
-    <a href="/Krishna_Kumar_Resume_Placement_2026.pdf" download className="sidebar-resume-button">
+    <a href="/Krishna_Kumar_Resume_Placement_2026 NGI.pdf" download="Krishna_Kumar_Resume_Placement_2026 NGI.pdf" className="sidebar-resume-button">
       <i className="bi bi-file-earmark-arrow-down" />
       <span>Download Resume</span>
     </a>
@@ -42,7 +42,7 @@ function Title({ title, children }) {
 
 function Hero() {
   return <section id="hero" className="hero section dark-background">
-    <img src="/assets/img/krishna pic onam.jpg" alt="" data-aos="fade-in" />
+    <img src="/assets/img/Professional pic Krishna.jpeg" alt="Krishna Kumar" data-aos="fade-in" />
     <div className="container" data-aos="fade-up" data-aos-delay="100"><h2>Krishna Kumar.KM</h2><p>I'm <span className="typed" data-typed-items="Software Developer,Full Stack Developer,React.js Developer,Python Flask Developer,UI/UX Designer" /></p></div>
   </section>
 }
@@ -51,7 +51,7 @@ function About() {
   return <section id="about" className="about section">
     <Title title="About"><p>I’m Krishna Kumar KM, a dedicated Computer Science Engineering student at Nehru Institute of Technology with a strong interest in web development, UI/UX design, and AI-assisted full-stack development. I build clean, responsive, and user-friendly applications using React.js, Python Flask, MongoDB, PostgreSQL, HTML, and CSS. Through academic projects and a four-month full-stack development internship, I have gained practical experience creating real-world software solutions. I am seeking an opportunity as a Software Developer where I can strengthen my technical skills, contribute to meaningful projects, and grow with the organization.</p></Title>
     <div className="container" data-aos="fade-up" data-aos-delay="100"><div className="row gy-4 justify-content-center">
-      <div className="col-lg-4 col-md-6 col-12"><div className="about-image-wrap"><img src="/assets/img/kmk pro.jpeg" className="img-fluid about-profile-image" alt="Krishna Kumar portrait" /></div></div>
+      <div className="col-lg-4 col-md-6 col-12"><div className="about-image-wrap"><img src="/assets/img/Professional pic Krishna.jpeg" className="img-fluid about-profile-image" alt="Krishna Kumar portrait" /></div></div>
       <div className="col-lg-8 col-md-12 col-12 content"><h2>Full Stack Developer &amp; UI/UX Designer.</h2>
         <p className="fst-italic py-3">I enjoy turning ideas into practical applications that combine thoughtful interfaces with reliable backend functionality. My experience includes React.js frontends, Python Flask APIs, MongoDB and PostgreSQL databases, deployment with Vercel and Render, and AI-assisted development. I also work with Figma, wireframing, prototyping, GitHub, and prompt engineering, supported by strong problem-solving, logical thinking, teamwork, and communication skills.</p>
         <div className="row"><Details items={['Birthday:|29/01/2006', 'Phone:|+91 8807436007', 'City:|Idukki, Kerala']} /><Details items={['Degree:|BE Computer Science and Engineering', 'CGPA:|8.21', 'Email:|krishnakumarkm2901@gmail.com']} /></div>
@@ -78,7 +78,15 @@ function Skills() {
 const technicalSkills = ['Programming Languages: Python', 'Web Frameworks: HTML, CSS, React.js', 'Backend Frameworks: Python Flask', 'UI/UX Design: Figma, Wireframing, Prototyping, User Interface Design', 'Database Management: MongoDB, PostgreSQL', 'AI & Generative AI: AI-Assisted Full Stack Development', 'Additional Knowledge: Prompt Engineering', 'Tools & Environments: Visual Studio Code, Jupyter Notebook, GitHub, MS Word, Pg-Admin, Figma, Render', 'Soft Skills: Problem-Solving, Logical Thinking, Quick Learning, Team Collaboration, Communication']
 
 const projects = [
-  ['NIT Campus Mart', 'Full Stack Web Application — Student marketplace with login, product upload, search, and admin approval. HTML, CSS, JavaScript, Python Flask, MongoDB, Cloudinary, GitHub, Render.'],
+  [
+    'NIT Campus Coder (Full Stack Web Application)',
+    [
+      'Developed a coding platform where students can practice programming and participate in coding contests.',
+      'Added an online code editor, code execution, MCQ tests, and leaderboards.',
+      'Created admin features to manage contests, questions, students, and performance reports.',
+      'Technologies: React.js, Python Flask, MongoDB Atlas, Piston API',
+    ],
+  ],
   ['Placement Tracker', 'Full Stack Web Application — Student and admin dashboards with coding-platform integration. React.js, Python Flask, MongoDB, GitHub, Vercel, Render.'],
   ['Menu Management System', 'Responsive CRUD web application for adding, viewing, editing, and deleting menu items using HTML, CSS, JavaScript, and GitHub.'],
   ['ATM Management System', 'Console-based Python OOP application with balance checking, deposit, and withdrawal features.'],
@@ -94,7 +102,7 @@ function Resume() {
       <h3 className="resume-title">Education</h3><div className="resume-item"><h4>BE Computer Science and Engineering</h4><h5>2023 – 2027 | CGPA: 8.21</h5><p><em>Nehru Institute of Technology</em></p></div>
       <div className="resume-item"><h4>12th Standard — State Board of Tamil Nadu</h4><h5>2022 – 2023 | 80.3%</h5><p><em>Velammal Matriculation Higher Secondary School</em></p></div><div className="resume-item"><h4>10th Standard — State Board of Tamil Nadu</h4><h5>2020 – 2021 | Pass</h5><p><em>Velammal Matriculation Higher Secondary School</em></p></div>
     </div><div className="col-lg-6" data-aos="fade-up" data-aos-delay="200"><h3 className="resume-title">Technical Skills</h3><div className="resume-item"><ul>{technicalSkills.map((skill) => <li key={skill}>{skill}</li>)}</ul></div><h3 className="resume-title">Internship</h3><div className="resume-item"><h4>Full Stack Development Intern</h4><h5>4 Months</h5><p><em>Code Core Global HiTech Solution, Coimbatore</em></p></div></div>
-      <div className="col-lg-6"><h3 className="resume-title">Projects</h3>{projects.map(([name, description]) => <div className="resume-item" key={name}><h4>{name}</h4><p>{description}</p></div>)}</div>
+      <div className="col-lg-6"><h3 className="resume-title">Projects</h3>{projects.map(([name, description]) => <div className="resume-item" key={name}><h4>{name}</h4>{Array.isArray(description) ? <ul>{description.map((item) => <li key={item}>{item}</li>)}</ul> : <p>{description}</p>}</div>)}</div>
       <div className="col-lg-6"><h3 className="resume-title">Workshops &amp; Certifications</h3><div className="resume-item"><h4>Workshops</h4><ul><li>Green Skills and Python — Nehru Institute of Technology, 2024</li><li>One-Day Hands-on Workshop on Full Stack Development — Nehru Institute of Technology, 2025</li></ul></div><div className="resume-item"><h4>Certifications</h4><ul><li>Python for Data Science, AI &amp; Development — IBM (Coursera), 2024</li><li>Machine Learning — Coursera, 2024</li><li>AI Foundations Associate — Oracle University, 2025</li></ul></div></div>
     </div></div>
   </section>
