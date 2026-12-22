@@ -76,3 +76,13 @@
   object-fit: cover;
   object-position: center top;
 }
+
+.contact a.info-item {
+  color: inherit;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.contact a.info-item:hover p {
+  color: var(--accent-color);
+}

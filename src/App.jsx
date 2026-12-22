@@ -112,12 +112,14 @@ function Contact() {
   return <section id="contact" className="contact section">
     <Title title="Contact"><p>Let’s connect and build something meaningful.<br />Your ideas matter, and I’m here to bring them to life.<br />Reach out anytime — I’d love to collaborate.</p></Title>
     <div className="container" data-aos="fade-up" data-aos-delay="100"><div className="row gy-4 justify-content-center"><div className="col-lg-5 col-md-6 col-12"><div className="info-wrap">
-      <Info icon="bi-geo-alt" title="Address">119/15, Murugan Illam, Pudhukadu Bagam, Pampadumpara, Idukki, Kerala.</Info><Info icon="bi-telephone" title="Call Us">+91 8807436007</Info><Info icon="bi-envelope" title="Email Us">krishnakumarkm2901@gmail.com</Info>
+      <Info icon="bi-geo-alt" title="Address" href="https://www.google.com/maps/search/?api=1&query=119%2F15%2C+Murugan+Illam%2C+Pudhukadu+Bagam%2C+Pampadumpara%2C+Idukki%2C+Kerala" external>119/15, Murugan Illam, Pudhukadu Bagam, Pampadumpara, Idukki, Kerala.</Info><Info icon="bi-telephone" title="Call Us" href="tel:+918807436007">+91 8807436007</Info><Info icon="bi-envelope" title="Email Us" href="mailto:krishnakumarkm2901@gmail.com">krishnakumarkm2901@gmail.com</Info>
     </div></div><div className="col-lg-10"><div className="map-responsive"><iframe title="Pampadumpara map" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d5907.822602230353!2d77.1535056679823!3d9.79760473938761!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3b07a851d97ba561%3A0xf5df7574d3caa9e9!2sPampadumpara%2C%20Kerala%20685553!5e0!3m2!1sen!2sin!4v1763270420213!5m2!1sen!2sin" width="100%" height="450" style={{ border: 0 }} allowFullScreen loading="lazy" referrerPolicy="no-referrer-when-downgrade" /></div></div></div></div>
   </section>
 }
 
-function Info({ icon, title, children }) { return <div className="info-item d-flex" data-aos="fade-up"><i className={`bi ${icon} flex-shrink-0`} /><div><h3>{title}</h3><p>{children}</p></div></div> }
+function Info({ icon, title, href, external, children }) {
+  return <a href={href} target={external ? '_blank' : undefined} rel={external ? 'noopener noreferrer' : undefined} className="info-item d-flex" data-aos="fade-up"><i className={`bi ${icon} flex-shrink-0`} /><div><h3>{title}</h3><p>{children}</p></div></a>
+}
 
 export default function App() {
   const [headerOpen, setHeaderOpen] = useState(false)
@@ -134,5 +136,5 @@ export default function App() {
     document.addEventListener('scroll', onScroll, { passive: true }); onScroll()
     return () => { document.removeEventListener('scroll', onScroll); typed?.destroy() }
   }, [])
-  return <><Header open={headerOpen} setOpen={setHeaderOpen} /><main className="main"><Hero /><About /><Skills /><Resume /><Contact /></main><footer id="footer" className="footer position-relative light-background"><div className="container"><div className="copyright text-center"><p>© <span>Copyright</span> <strong className="px-1 sitename">Krishna_Portfolio</strong> <span>All Rights Reserved</span></p></div></div></footer><a href="#hero" id="scroll-top" className={`scroll-top d-flex align-items-center justify-content-center${showTop ? ' active' : ''}`}><i className="bi bi-arrow-up-short" /></a></>
+  return <><Header open={headerOpen} setOpen={setHeaderOpen} /><main className="main"><Hero /><About /><Skills /><Resume /><Contact /></main><a href="#hero" id="scroll-top" className={`scroll-top d-flex align-items-center justify-content-center${showTop ? ' active' : ''}`}><i className="bi bi-arrow-up-short" /></a></>
 }
